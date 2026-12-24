@@ -1,0 +1,39 @@
+BasedOnStyle: LLVM
+
+Language: Cpp
+
+IndentWidth: 4
+UseTab: Never
+ColumnLimit: 80
+
+BreakBeforeBraces: Attach
+IndentCaseLabels: false
+PointerAlignment: Right
+SpaceBeforeParens: ControlStatements
+
+BinPackParameters: false
+AllowAllParametersOfDeclarationOnOneline: false
+
+SortIncludes:
+  Enabled:         true
+  IgnoreCase:      false
+  IgnoreExtension: false
+
+IncludeBlocks: Preserve
+ReflowComments: true
+
+PackArguments:
+  BinPack:         BinPack
+  BreakAfter:      0
+PackConstructorInitializers: BinPack
+PackParameters:
+  BinPack:         OnePerLine
+  BreakAfter:      0
+PenaltyBreakAssignment: 2
+PenaltyBreakBeforeFirstCallParameter: 19
+PenaltyBreakBeforeMemberAccess: 150
+PenaltyBreakComment: 300
+PenaltyBreakFirstLessLess: 120
+PenaltyBreakOpenParenthesis: 0
+PenaltyBreakScopeResolution: 500
+PenaltyBreakString: 1000
