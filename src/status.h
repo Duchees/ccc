@@ -23,6 +23,12 @@
 #ifndef CCC_STATUS_H
 #define CCC_STATUS_H
 
-enum CCC_status { CCC_SUCCESS = 0, CCC_FAILURE = 1 };
+enum ccc_status {
+    CCC_SUCCESS = 0,
+    CCC_FAILURE = 1,
+    CCC_OUT_OF_MEMORY = 2,
+    CCC_BUFFER_OVERFLOW = 3,
+    CCC_READ_ERROR = 4
+};
 
 #endif /* CCC_STATUS_H */
