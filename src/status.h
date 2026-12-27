@@ -25,10 +25,10 @@
 
 enum ccc_status {
     CCC_SUCCESS = 0,
-    CCC_FAILURE = 1,
-    CCC_OUT_OF_MEMORY = 2,
-    CCC_BUFFER_OVERFLOW = 3,
-    CCC_READ_ERROR = 4
+    CCC_FAILURE,
+    CCC_OUT_OF_MEMORY,
+    CCC_BUFFER_OVERFLOW,
+    CCC_READ_ERROR
 };
 
 #endif /* CCC_STATUS_H */
